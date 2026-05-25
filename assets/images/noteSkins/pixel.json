@@ -1,0 +1,33 @@
+{
+  "name": "Funkin (Week 6)",
+  "scale": 6,
+  "texturePath": "weeb/pixelUI/arrows-pixels",
+  "sustainPath": "weeb/pixelUI/arrowEnds",
+  "type": "grid",
+  "antialiasing": true,
+  "gridData": {
+    "strums": {
+      "gridSize":[17,17],
+      "grey": [[0], [1], [2], [3]],
+      "press": [
+        [4, 8],
+        [5, 9],
+        [6, 10],
+        [7, 11]
+      ],
+      "confirm": [
+        [13, 17],
+        [14, 18],
+        [15, 19],
+        [16, 20]
+      ]
+    },
+    "notes": {
+      "gridSizeNotes":[17,17],
+      "gridSizeHolds":[7,6],
+      "arrow": [[4], [5], [6], [7]],
+      "hold": [[0], [1], [2], [3]],
+      "end": [[4], [5], [6], [7]]
+    }
+  }
+}

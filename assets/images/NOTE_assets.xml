@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_assets.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="arrowDOWN0000" x="1028" y="0" width="157" height="157"/>
+	<SubTexture name="arrowLEFT0000" x="1185" y="0" width="157" height="157"/>
+	<SubTexture name="arrowRIGHT0000" x="1342" y="0" width="157" height="157"/>
+	<SubTexture name="arrowUP0000" x="1499" y="0" width="157" height="157"/>
+	<SubTexture name="blue0000" x="0" y="0" width="157" height="157"/>
+	<SubTexture name="blue hold end0000" x="157" y="0" width="50" height="22"/>
+	<SubTexture name="blue hold piece0000" x="207" y="0" width="50" height="20"/>
+	<SubTexture name="down confirm0000" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="down confirm0001" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="down confirm0002" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="down confirm0003" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="down press0000" x="512" y="256" width="157" height="157"/>
+	<SubTexture name="down press0001" x="512" y="256" width="157" height="157"/>
+	<SubTexture name="down press0002" x="669" y="256" width="157" height="157"/>
+	<SubTexture name="down press0003" x="669" y="256" width="157" height="157"/>
+	<SubTexture name="green0000" x="257" y="0" width="157" height="157"/>
+	<SubTexture name="green hold end0000" x="414" y="0" width="50" height="22"/>
+	<SubTexture name="green hold piece0000" x="464" y="0" width="50" height="20"/>
+	<SubTexture name="left confirm0000" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="left confirm0001" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="left confirm0002" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="left confirm0003" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="left press0000" x="1594" y="256" width="157" height="157"/>
+	<SubTexture name="left press0001" x="1594" y="256" width="157" height="157"/>
+	<SubTexture name="left press0002" x="1751" y="256" width="157" height="157"/>
+	<SubTexture name="left press0003" x="1751" y="256" width="157" height="157"/>
+	<SubTexture name="loop down confirm0000" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0001" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0002" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0003" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0004" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0005" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0006" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0007" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0008" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0009" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0010" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0011" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0012" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0013" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0014" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0015" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0016" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0017" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0018" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0019" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0020" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0021" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0022" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0023" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0024" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0025" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0026" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0027" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0028" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0029" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0030" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0031" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0032" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0033" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0034" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0035" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0036" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0037" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0038" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0039" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0040" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0041" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0042" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0043" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0044" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0045" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0046" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0047" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0048" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0049" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0050" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0051" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0052" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0053" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0054" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0055" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0056" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0057" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0058" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0059" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0060" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0061" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0062" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0063" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0064" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0065" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0066" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0067" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0068" x="1656" y="0" width="256" height="256"/>
+	<SubTexture name="loop down confirm0069" x="0" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0070" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop down confirm0071" x="256" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0000" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0001" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0002" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0003" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0004" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0005" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0006" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0007" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0008" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0009" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0010" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0011" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0012" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0013" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0014" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0015" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0016" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0017" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0018" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0019" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0020" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0021" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0022" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0023" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0024" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0025" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0026" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0027" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0028" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0029" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0030" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0031" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0032" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0033" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0034" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0035" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0036" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0037" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0038" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0039" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0040" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0041" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0042" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0043" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0044" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0045" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0046" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0047" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0048" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0049" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0050" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0051" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0052" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0053" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0054" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0055" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0056" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0057" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0058" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0059" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0060" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0061" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0062" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0063" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0064" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0065" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0066" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0067" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0068" x="826" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0069" x="1082" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0070" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop left confirm0071" x="1338" y="256" width="256" height="256"/>
+	<SubTexture name="loop right confirm0000" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0001" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0002" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0003" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0004" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0005" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0006" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0007" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0008" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0009" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0010" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0011" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0012" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0013" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0014" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0015" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0016" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0017" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0018" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0019" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0020" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0021" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0022" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0023" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0024" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0025" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0026" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0027" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0028" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0029" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0030" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0031" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0032" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0033" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0034" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0035" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0036" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0037" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0038" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0039" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0040" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0041" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0042" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0043" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0044" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0045" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0046" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0047" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0048" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0049" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0050" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0051" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0052" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0053" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0054" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0055" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0056" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0057" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0058" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0059" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0060" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0061" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0062" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0063" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0064" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0065" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0066" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0067" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0068" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0069" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0070" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop right confirm0071" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0000" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0001" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0002" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0003" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0004" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0005" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0006" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0007" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0008" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0009" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0010" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0011" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0012" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0013" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0014" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0015" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0016" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0017" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0018" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0019" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0020" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0021" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0022" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0023" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0024" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0025" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0026" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0027" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0028" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0029" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0030" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0031" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0032" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0033" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0034" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0035" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0036" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0037" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0038" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0039" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0040" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0041" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0042" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0043" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0044" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0045" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0046" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0047" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0048" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0049" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0050" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0051" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0052" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0053" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0054" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0055" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0056" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0057" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0058" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0059" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0060" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0061" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0062" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0063" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0064" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0065" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0066" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0067" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0068" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0069" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0070" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="loop up confirm0071" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="pruple end hold0000" x="514" y="0" width="50" height="22"/>
+	<SubTexture name="purple0000" x="564" y="0" width="157" height="157"/>
+	<SubTexture name="purple hold piece0000" x="721" y="0" width="50" height="20"/>
+	<SubTexture name="red0000" x="771" y="0" width="157" height="157"/>
+	<SubTexture name="red hold end0000" x="928" y="0" width="50" height="22"/>
+	<SubTexture name="red hold piece0000" x="978" y="0" width="50" height="20"/>
+	<SubTexture name="right confirm0000" x="0" y="512" width="256" height="256"/>
+	<SubTexture name="right confirm0001" x="256" y="512" width="256" height="256"/>
+	<SubTexture name="right confirm0002" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="right confirm0003" x="512" y="512" width="256" height="256"/>
+	<SubTexture name="right press0000" x="1536" y="512" width="157" height="157"/>
+	<SubTexture name="right press0001" x="1536" y="512" width="157" height="157"/>
+	<SubTexture name="right press0002" x="1693" y="512" width="157" height="157"/>
+	<SubTexture name="right press0003" x="1693" y="512" width="157" height="157"/>
+	<SubTexture name="up confirm0000" x="768" y="512" width="256" height="256"/>
+	<SubTexture name="up confirm0001" x="1024" y="512" width="256" height="256"/>
+	<SubTexture name="up confirm0002" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="up confirm0003" x="1280" y="512" width="256" height="256"/>
+	<SubTexture name="up press0000" x="1850" y="512" width="157" height="157"/>
+	<SubTexture name="up press0001" x="1850" y="512" width="157" height="157"/>
+	<SubTexture name="up press0002" x="0" y="768" width="157" height="157"/>
+	<SubTexture name="up press0003" x="0" y="768" width="157" height="157"/>
+</TextureAtlas>

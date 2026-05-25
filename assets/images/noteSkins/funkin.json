@@ -1,0 +1,30 @@
+{
+  "name": "Funkin (Default)",
+  "scale": 0.7,
+  "texturePath": "NOTE_assets",
+  "sustainPath": "NOTE_assets",
+  "type": "sparrow",
+  "antialiasing": true,
+  "animations": {
+    "strums": {
+      "grey": ["arrowLEFT", "arrowDOWN", "arrowUP", "arrowRIGHT"],
+      "press": ["left press", "down press", "up press", "right press"],
+      "confirm": ["left confirm", "down confirm", "up confirm", "right confirm"]
+    },
+    "notes": {
+      "arrow": ["purple0", "blue0", "green0", "red0"],
+      "end": [
+        "purple hold end0",
+        "blue hold end0",
+        "green hold end0",
+        "red hold end0"
+      ],
+      "hold": [
+        "purple hold piece0",
+        "blue hold end0",
+        "green hold end0",
+        "red hold end0"
+      ]
+    }
+  }
+}
